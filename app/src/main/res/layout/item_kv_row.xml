@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="9dp"
+    android:paddingBottom="9dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="9dp">
+    <TextView
+        android:textSize="20sp"
+        android:textColor="@color/accent_text"
+        android:id="@+id/kvIcon"
+        android:layout_width="28dp"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:fontFamily="@font/material_icons"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="@color/text_color3"
+        android:id="@+id/kvLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"/>
+    <TextView
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_color"
+        android:ellipsize="middle"
+        android:gravity="end"
+        android:id="@+id/kvValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"/>
+</LinearLayout>

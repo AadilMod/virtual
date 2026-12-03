@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp">
+    <EditText
+        android:textSize="14sp"
+        android:textColor="@color/text_color"
+        android:textColorHint="@color/text_color4"
+        android:id="@+id/etPackage"
+        android:background="@drawable/bg_dialog_detail"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="Package name"
+        android:maxLines="1"
+        android:layout_weight="1"
+        android:inputType="textNoSuggestions"
+        android:imeOptions="actionDone"
+        android:paddingHorizontal="14dp"
+        android:autofillHints="none"
+        android:importantForAutofill="no"/>
+    <TextView
+        android:textSize="24sp"
+        android:textColor="@color/background_main"
+        android:gravity="center"
+        android:id="@+id/btnPick"
+        android:background="@drawable/bg_circle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="apps"
+        android:contentDescription="Choose an installed app"
+        android:fontFamily="@font/material_icons"
+        android:layout_marginStart="8dp"/>
+</LinearLayout>

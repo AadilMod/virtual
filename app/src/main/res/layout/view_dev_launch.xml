@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp">
+    <RadioGroup
+        android:id="@+id/rg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:textColor="@color/text_color"
+            android:id="@+id/rbNone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nothing, launch as it is"
+            app:buttonTint="@color/accent_button"/>
+        <RadioButton
+            android:textColor="@color/text_color"
+            android:id="@+id/rbOffset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Offset tester"
+            app:buttonTint="@color/accent_button"/>
+        <RadioButton
+            android:textColor="@color/text_color"
+            android:id="@+id/rbCustom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My own library (.so)"
+            app:buttonTint="@color/accent_button"/>
+    </RadioGroup>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/pathRow"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+        <EditText
+            android:textSize="13sp"
+            android:textColor="@color/text_color"
+            android:textColorHint="@color/text_color4"
+            android:id="@+id/etPath"
+            android:background="@drawable/bg_dialog_detail"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="/storage/emulated/0/lib.so"
+            android:maxLines="1"
+            android:layout_weight="1"
+            android:inputType="textNoSuggestions"
+            android:paddingHorizontal="14dp"
+            android:importantForAutofill="no"/>
+        <TextView
+            android:textSize="24sp"
+            android:textColor="@color/background_main"
+            android:gravity="center"
+            android:id="@+id/btnChoose"
+            android:background="@drawable/bg_circle"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="folder_open"
+            android:contentDescription="Choose a file"
+            android:fontFamily="@font/material_icons"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/activityBox"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp">
+        <TextView
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Load in activity (optional)"/>
+        <EditText
+            android:textSize="13sp"
+            android:textColor="@color/text_color"
+            android:textColorHint="@color/text_color4"
+            android:id="@+id/etActivity"
+            android:background="@drawable/bg_dialog_detail"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:hint="MainActivity or com.game.MainActivity"
+            android:maxLines="1"
+            android:inputType="textNoSuggestions"
+            android:paddingHorizontal="14dp"
+            android:importantForAutofill="no"/>
+        <TextView
+            android:textSize="11sp"
+            android:textColor="@color/text_color4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Empty = the first activity. Otherwise the library is loaded only when this activity opens (use it when a game opens a login activity first). Remembered for the next launch."/>
+    </LinearLayout>
+</LinearLayout>

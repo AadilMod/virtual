@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_button">#a8c7fa</color>
+    <color name="accent_text">#a8c7fa</color>
+    <color name="background_main">#ff0b0f19</color>
+    <color name="bottom_nav_color">#ff19233a</color>
+    <color name="card_color">#ff11162a</color>
+    <color name="card_color2">#ff555555</color>
+    <color name="on_accent">#062e6f</color>
+    <color name="search_icons_color">#ff999999</color>
+    <color name="text_color">#ffffffff</color>
+    <color name="text_color2">#ffe6e6e6</color>
+    <color name="text_color3">#ffb3b3b3</color>
+    <color name="text_color4">#ff888888</color>
+</resources>
